@@ -56,6 +56,17 @@
     It is a courier font, a size smaller and black in color.
     </font>
     </p>
-    </body>
 
+    <form action="index.php" method="get">
+        <label>USERNAME: </label> <br>
+        <input type="text" name="username"> <br>
+        <label>PASSWORD: </label>
+        <input type="password" name="password"> <br>
+        <input type="submit" value="log_in">
+    </form>
+    </body>
 </html>
+<?php
+echo "{$_GET["username"]} <br>"; //Display username
+echo "{$_GET["password"]} <br>"; //Display password
+?>
